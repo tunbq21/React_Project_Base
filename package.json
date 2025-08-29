@@ -1,6 +1,11 @@
 {
   "name": "nextjs-project",
   "version": "0.1.0",
+  "author": {
+    "name": "Bui Quang Tuan",
+    "email": "tbuiquang103@gmail.com",
+    "url": "https://example.com"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
@@ -9,17 +14,19 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ant-design/nextjs-registry": "1.1.0",
+    "antd": "5.27.1",
+    "next": "15.5.2",
     "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.2"
+    "react-dom": "19.1.0"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.5.2",
-    "@eslint/eslintrc": "^3"
+    "typescript": "^5"
   }
 }
